@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" role="img" aria-labelledby="title desc">
+  <title id="title">Jayasimha Reddy K</title>
+  <desc id="desc">Full-stack and systems developer. An animated orbit, packet stream, and storage diagram represent my projects.</desc>
+  <style>
+    .satellite { transform-origin: 725px 121px; animation: orbit 12s linear infinite }
+    .packet { animation: flow 3s linear infinite }
+    .packet-next { animation-delay: -1.5s }
+    .signal { transform-origin: 725px 121px; animation: pulse 4s ease-out infinite }
+    .cell { animation: light 3s ease-in-out infinite }
+    .cell-next { animation-delay: -1s }
+    @keyframes orbit { to { transform: rotate(360deg) } }
+    @keyframes flow {
+      0% { transform: translateX(0); opacity: 0 }
+      15%, 85% { opacity: 1 }
+      100% { transform: translateX(152px); opacity: 0 }
+    }
+    @keyframes pulse {
+      0% { transform: scale(.65); opacity: .85 }
+      80%, 100% { transform: scale(1.85); opacity: 0 }
+    }
+    @keyframes light { 50% { opacity: .3 } }
+    @media (prefers-reduced-motion: reduce) {
+      .satellite, .packet, .signal, .cell { animation: none }
+      .packet-next { transform: translateX(76px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b22"/>
+      <stop offset="1" stop-color="#0c1218"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#253941" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="920" height="296" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="920" height="296" fill="url(#background)"/>
+    <rect x="560" width="360" height="296" fill="url(#grid)" opacity=".55"/>
+    <path d="M560 0V296" stroke="#2b4148"/>
+    <path d="M48 69h24" stroke="#f6b77b" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="monospace" font-size="15" letter-spacing="2" fill="#a7bfc5">
+      <text x="85" y="74">BENGALURU, INDIA</text>
+      <text x="48" y="226" fill="#8ce1ce">WEB APPS / BACKENDS / C++ SYSTEMS</text>
+    </g>
+    <g font-family="sans-serif" font-weight="700" font-size="58" fill="#f0f7f7">
+      <text x="46" y="135">Jayasimha</text>
+      <text x="46" y="194">Reddy K</text>
+    </g>
+    <g fill="none" stroke="#39545c">
+      <circle cx="725" cy="121" r="68"/>
+      <circle cx="725" cy="121" r="52" stroke-dasharray="2 6"/>
+      <path d="M725 49V193M653 121H797" opacity=".7"/>
+      <path d="M609 238H850"/>
+      <path d="M725 190V218Q725 238 705 238" stroke-dasharray="3 5"/>
+    </g>
+    <circle class="signal" cx="725" cy="121" r="19" fill="none" stroke="#8ce1ce" opacity=".55"/>
+    <circle cx="725" cy="121" r="11" fill="#8ce1ce"/>
+    <g class="satellite">
+      <circle cx="793" cy="121" r="9" fill="#f6b77b" opacity=".16"/>
+      <circle cx="793" cy="121" r="4.5" fill="#f6b77b"/>
+    </g>
+    <rect x="603" y="232" width="12" height="12" rx="2" fill="#f6b77b"/>
+    <circle class="packet" cx="624" cy="238" r="3.5" fill="#f6b77b"/>
+    <circle class="packet packet-next" cx="624" cy="238" r="3.5" fill="#8ce1ce"/>
+    <rect x="784" y="222" width="67" height="32" rx="5" fill="#132229" stroke="#52747a"/>
+    <rect class="cell" x="793" y="231" width="12" height="14" rx="2" fill="#8ce1ce"/>
+    <rect class="cell cell-next" x="811" y="231" width="12" height="14" rx="2" fill="#8ce1ce"/>
+    <rect x="829" y="231" width="12" height="14" rx="2" fill="#8ce1ce"/>
+  </g>
+  <rect x=".5" y=".5" width="919" height="295" rx="17.5" fill="none" stroke="#354b53"/>
+</svg>
