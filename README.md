@@ -1,36 +1,58 @@
-# Jayasimha Reddy K
+<p align="center">
+  <img src="assets/profile-cover.webp" width="960" alt="Jayasimha Reddy K, Bengaluru, India. Node.js, Python, and C++." />
+</p>
 
-**Node.js backend engineering · Python retrieval and inference · C++ systems**
+<p align="center">
+  <a href="https://jayasimhareddy.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/jayasimhareddyk">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:jayasimhareddy.contact@gmail.com">Email</a>
+</p>
 
-Computer Science ’27 at MVJ College of Engineering. Bengaluru. Former software engineering and research intern at IISc’s CINT Lab.
+I build backend services in **Node.js** and retrieval and inference systems in **Python**. I’m a computer science student at MVJ College of Engineering (class of 2027) and a former software engineering and research intern at IISc Bengaluru.
 
-[Portfolio](https://jayasimhareddy.vercel.app/) · [LinkedIn](https://linkedin.com/in/jayasimhareddyk) · [Email](mailto:jayasimhareddy.contact@gmail.com)
+## Sluice · Transaction ingestion in Node.js
 
-## Sluice · What happens when a request is retried?
+A gateway for accepting transactions and recording them in a ledger. Fastify takes the request, Redis checks the request key and rate limit, and Kafka queues the transaction. The worker writes the ledger entry and balance update together in PostgreSQL.
 
-![Excerpt from a local Sluice unit test run with nine passing tests](assets/sluice-tests.gif)
+[![Sluice operations console showing recent transactions, queue backlog, and service health](assets/sluice-console.jpg)](https://github.com/JAYASIMHAREDDYK/Sluice)
 
-Fastify accepts the request, Redis checks its idempotency key, and Kafka holds it until the worker can write to PostgreSQL. The database deduplication key also protects the balance update when a Kafka record is replayed. [Source](https://github.com/JAYASIMHAREDDYK/Sluice) · [Test output](assets/sluice-run.txt)
+<sub>Operations console with sample data.</sub>
+
+[Source and architecture](https://github.com/JAYASIMHAREDDYK/Sluice) · [Load test and conditions](https://github.com/JAYASIMHAREDDYK/Sluice#historical-benchmark)
 
 <details>
-<summary>See the operations console</summary>
+<summary>Watch the local unit tests · 9 passed</summary>
 
-![Sluice operations console populated with sample data](assets/sluice-console.jpg)
+![Sluice unit test output showing nine passing tests](assets/sluice-tests.gif)
+
+[Read the transcript](assets/sluice-run.txt)
 
 </details>
 
-## IISc · From spoken audio to a streamed response
+## Research and applied AI · Python
 
-At the CINT Lab, I worked on the research portal and YogaBud. The audio pipeline used Whisper and ONNX Runtime, and the retrieval service searched an in-memory BM25 index over 135 transcripts. The IISc write-up reports **3.1 ms mean retrieval time** in its comparison. [IISc engineering write-up](https://jayasimhareddyk.vercel.app/blog/my-iisc-research-experience) · [Audio pipeline write-up](https://jayasimhareddyk.vercel.app/blog/building-an-audio-language-model)
+**IISc Bengaluru, CINT Lab** · Jul 2025 – Sep 2026
 
-I also built the 3D telemetry dashboard for **STRATOS**, a spacecraft fault-recovery simulation. [STRATOS write-up](https://jayasimhareddyk.vercel.app/blog/how-i-built-stratos)
+I built the lab’s research portal and worked on YogaBud’s Python retrieval and inference services. The audio pipeline used Whisper and ONNX Runtime, while BM25 searched a collection of 135 transcripts. The research write-up reports **3.1 ms mean retrieval time** in its benchmark.
 
-## C++ · At the wire and in the order book
+[Inside IISc CINT Lab](https://jayasimhareddy.vercel.app/blog/my-iisc-research-experience) · [Audio pipeline](https://jayasimhareddy.vercel.app/blog/building-an-audio-language-model)
 
-![A live local RedisClone session showing RESP2 replies to PING, SET, GET, EXPIRE, and TTL](assets/redisclone-session.gif)
+I also built the 3D telemetry dashboard for **STRATOS**, a spacecraft fault-recovery simulator. [STRATOS write-up](https://jayasimhareddy.vercel.app/blog/how-i-built-stratos)
 
-**RedisClone** is a C++17 datastore with a Linux epoll event loop and asynchronous replication. The clip shows real RESP2 replies from a locally built server. [Source](https://github.com/JAYASIMHAREDDYK/RedisClone) · [Transcript](assets/redisclone-run.txt)
+## Systems projects · C++
 
-**Order Matching Engine** is a limit order book with price-time priority. Orders at the same price execute in arrival order. [Source](https://github.com/JAYASIMHAREDDYK/Order-matching-engine)
+- **[RedisClone](https://github.com/JAYASIMHAREDDYK/RedisClone)** · A C++17 datastore that speaks RESP2, with a Linux epoll event loop, incremental rehashing, and asynchronous replication.
+- **[Order Matching Engine](https://github.com/JAYASIMHAREDDYK/Order-matching-engine)** · A limit order book that matches by price and then arrival time, with PMR allocation on the execution path.
 
-**Selected awards:** CODEX 2026 second prize and Meta PyTorch OpenEnv Hackathon Top 100.
+<details>
+<summary>Watch a local RedisClone session</summary>
+
+![Local RedisClone server replying to PING, SET, GET, EXPIRE, and TTL](assets/redisclone-session.gif)
+
+[Read the RESP2 transcript](assets/redisclone-run.txt)
+
+</details>
+
+---
+
+**Awards** · Second prize at CODEX 2026 for solar irradiance forecasting · Top 100 at Meta PyTorch OpenEnv
