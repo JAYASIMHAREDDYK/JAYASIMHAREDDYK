@@ -4,7 +4,7 @@
 
 Computer Science ’27 at MVJ College of Engineering. Bengaluru. Former software engineering and research intern at IISc’s CINT Lab.
 
-[Portfolio](https://jayasimhareddyk.vercel.app/) · [LinkedIn](https://linkedin.com/in/jayasimhareddyk) · [Email](mailto:jayasimhareddy.contact@gmail.com)
+[Portfolio](https://jayasimhareddy.vercel.app/) · [LinkedIn](https://linkedin.com/in/jayasimhareddyk) · [Email](mailto:jayasimhareddy.contact@gmail.com)
 
 ## Sluice · What happens when a request is retried?
 
