@@ -1,0 +1,10 @@
+> PING
++PONG
+> SET visits 41
++OK
+> GET visits
+$2\r\n41
+> EXPIRE visits 60
+:1
+> TTL visits
+:60

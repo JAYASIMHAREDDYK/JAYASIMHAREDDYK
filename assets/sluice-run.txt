@@ -1,0 +1,38 @@
+
+> sluice@1.0.0 test:unit
+> node --test unit.test.js
+
+✔ validation helpers parse config and canonicalize JSON hashes (1.619615ms)
+✔ validateTransactionRequest enforces types, positive integers, and matching headers (0.300058ms)
+✔ limit.js validates rate inputs and encodes tenant keys safely (0.376258ms)
+✔ seen.js distinguishes in-flight, done, mismatch, and atomic cleanup (0.461923ms)
+✔ publish.js sends keyed Kafka message with acks -1 (0.160694ms)
+publish failed: kafka broker unavailable
+markDone failed: redis write failed
+rollback failed: socket closed during rollback
+unparseable message routed to dlq: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+invalid transaction schema routed to dlq at offset 2
+batch processing failed: connect ECONNREFUSED
+batch processing failed: connect ECONNREFUSED
+batch processing failed: connect ECONNREFUSED
+batch processing failed: connect ECONNREFUSED
+batch processing failed: connect ECONNREFUSED
+batch processing failed: connect ECONNREFUSED
+batch processing failed: invalid syntax
+batch processing failed: invalid syntax
+batch processing failed: invalid syntax
+batch processing failed: invalid syntax
+batch processing failed: invalid syntax
+batch processing failed: invalid syntax
+✔ gateway routes handle static UI, health, validation, 409, 422, 429, 503, and markDone failure (76.594614ms)
+✔ worker helpers validate payloads, detect transient errors, and sort (tenant_id, account_id) (0.394706ms)
+✔ worker saveTransactions batches queries, aggregates deltas, and preserves error on rollback failure (0.64883ms)
+✔ worker processBatch isolates retry counts per partition, spares transient errors, and DLQs poison messages (2.472656ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 229.222199
