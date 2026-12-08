@@ -1,58 +1,61 @@
-<p align="center">
-  <img src="assets/profile-cover.webp" width="960" alt="Jayasimha Reddy K, Bengaluru, India. Node.js, Python, and C++." />
-</p>
+# Jayasimha Reddy K
 
-<p align="center">
-  <a href="https://jayasimhareddy.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/jayasimhareddyk">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:jayasimhareddy.contact@gmail.com">Email</a>
-</p>
+I build backend services and systems software in Node.js, C++, and Python. I study computer science at MVJ College of Engineering (class of 2027) and previously interned at the Indian Institute of Science (IISc), Bengaluru.
 
-I build backend services in **Node.js** and retrieval and inference systems in **Python**. I’m a computer science student at MVJ College of Engineering (class of 2027) and a former software engineering and research intern at IISc Bengaluru.
+[Portfolio](https://jayasimhareddy.vercel.app/) · [LinkedIn](https://linkedin.com/in/jayasimhareddyk) · [Email](mailto:jayasimhareddy.contact@gmail.com)
 
-## Sluice · Transaction ingestion in Node.js
+## Featured projects
 
-A gateway for accepting transactions and recording them in a ledger. Fastify takes the request, Redis checks the request key and rate limit, and Kafka queues the transaction. The worker writes the ledger entry and balance update together in PostgreSQL.
+### [Sluice](https://github.com/JAYASIMHAREDDYK/Sluice)
 
-[![Sluice operations console showing recent transactions, queue backlog, and service health](assets/sluice-console.jpg)](https://github.com/JAYASIMHAREDDYK/Sluice)
-
-<sub>Operations console with sample data.</sub>
-
-[Source and architecture](https://github.com/JAYASIMHAREDDYK/Sluice) · [Load test and conditions](https://github.com/JAYASIMHAREDDYK/Sluice#historical-benchmark)
+An event-driven transaction ingestion gateway built with Node.js and Fastify. Redis handles rate limits and idempotency checks, Kafka buffers accepted requests, and a worker writes ledger entries and balance updates in the same PostgreSQL transaction.
 
 <details>
-<summary>Watch the local unit tests · 9 passed</summary>
+<summary>View the unit test run</summary>
 
-![Sluice unit test output showing nine passing tests](assets/sluice-tests.gif)
+![ASCII terminal excerpt showing nine Sluice unit tests passing](assets/sluice-tests.gif)
 
-[Read the transcript](assets/sluice-run.txt)
+[Full test transcript](assets/sluice-run.txt)
 
 </details>
 
-## Research and applied AI · Python
+### [CloudShield](https://github.com/JAYASIMHAREDDYK/CloudShield)
 
-**IISc Bengaluru, CINT Lab** · Jul 2025 – Sep 2026
-
-I built the lab’s research portal and worked on YogaBud’s Python retrieval and inference services. The audio pipeline used Whisper and ONNX Runtime, while BM25 searched a collection of 135 transcripts. The research write-up reports **3.1 ms mean retrieval time** in its benchmark.
-
-[Inside IISc CINT Lab](https://jayasimhareddy.vercel.app/blog/my-iisc-research-experience) · [Audio pipeline](https://jayasimhareddy.vercel.app/blog/building-an-audio-language-model)
-
-I also built the 3D telemetry dashboard for **STRATOS**, a spacecraft fault-recovery simulator. [STRATOS write-up](https://jayasimhareddy.vercel.app/blog/how-i-built-stratos)
-
-## Systems projects · C++
-
-- **[RedisClone](https://github.com/JAYASIMHAREDDYK/RedisClone)** · A C++17 datastore that speaks RESP2, with a Linux epoll event loop, incremental rehashing, and asynchronous replication.
-- **[Order Matching Engine](https://github.com/JAYASIMHAREDDYK/Order-matching-engine)** · A limit order book that matches by price and then arrival time, with PMR allocation on the execution path.
+An HTTP security gateway built with Express, Redis, and PostgreSQL. It checks web application firewall rules and shared rate limits before forwarding traffic to a private upstream service. A React dashboard lets operators review gateway decisions and manage policies.
 
 <details>
-<summary>Watch a local RedisClone session</summary>
+<summary>View the request flow</summary>
 
-![Local RedisClone server replying to PING, SET, GET, EXPIRE, and TTL](assets/redisclone-session.gif)
+![ASCII walkthrough showing a store request forwarded and a request matching a demo rule blocked and recorded](assets/cloudshield-flow.gif)
 
-[Read the RESP2 transcript](assets/redisclone-run.txt)
+[Operator walkthrough](https://github.com/JAYASIMHAREDDYK/CloudShield#operator-walkthrough)
 
 </details>
 
----
+### [RedisClone](https://github.com/JAYASIMHAREDDYK/RedisClone)
 
-**Awards** · Second prize at CODEX 2026 for solar irradiance forecasting · Top 100 at Meta PyTorch OpenEnv
+An in-memory datastore written in C++17 that speaks RESP2. It uses an epoll event loop on Linux and implements incremental rehashing, append-only persistence, and asynchronous primary–replica replication.
+
+<details>
+<summary>View a RESP2 session</summary>
+
+![ASCII terminal session showing RedisClone replies to PING, SET, GET, EXPIRE, and TTL](assets/redisclone-session.gif)
+
+[Full RESP2 transcript](assets/redisclone-run.txt)
+
+</details>
+
+## Other projects
+
+- [Order Matching Engine](https://github.com/JAYASIMHAREDDYK/Order-matching-engine) — C++17 limit order book with price–time priority, constant-time cancellation, and PMR allocation on the matching path.
+- [PolyCache](https://github.com/JAYASIMHAREDDYK/PolyCache) — Fixed-capacity C++17 cache with interchangeable LRU, LFU, and FIFO eviction policies.
+- [Audio Language Model](https://github.com/JAYASIMHAREDDYK/Audio-Language-Model-SHIH26-TID-320) — Speech transcription and audio interaction pipeline.
+- [Seconds Ahead](https://github.com/JAYASIMHAREDDYK/Second-Ahead) — ESP32-based collision-warning prototype with ultrasonic sensors and a browser telemetry dashboard.
+- [Troopod](https://github.com/JAYASIMHAREDDYK/Troopod) — Shopify theme for a home-care store, with configurable sections and an Ajax cart.
+- [STRATOS](https://jayasimhareddy.vercel.app/blog/how-i-built-stratos) — Spacecraft fault-recovery simulator. I built its 3D telemetry dashboard.
+
+## Research and writing
+
+At the IISc CINT Lab, I built the lab’s research portal and worked on Python retrieval and audio inference for YogaBud using BM25, Whisper, and ONNX Runtime.
+
+[IISc research experience](https://jayasimhareddy.vercel.app/blog/my-iisc-research-experience) · [Building an audio language model](https://jayasimhareddy.vercel.app/blog/building-an-audio-language-model)
